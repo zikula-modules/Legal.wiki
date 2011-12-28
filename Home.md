@@ -1,7 +1,10 @@
 ***
+
 **IMPORTANT**: 
+
 * _Bug fixes_ for the **Core version 1.3**-compatible module should be committed to the **release-2.0** branch.
 * The **master** branch is for **Core version 1.4**-compatible enhancements.
+
 ***
 
 #Project Information
